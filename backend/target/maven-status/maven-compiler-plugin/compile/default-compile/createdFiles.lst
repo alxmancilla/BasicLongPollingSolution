@@ -1,7 +1,0 @@
-com/example/notifications/service/NotificationService.class
-com/example/notifications/model/Notification.class
-com/example/notifications/NotificationApplication.class
-com/example/notifications/config/CorsConfig$1.class
-com/example/notifications/repository/NotificationRepository.class
-com/example/notifications/controller/NotificationController.class
-com/example/notifications/config/CorsConfig.class
